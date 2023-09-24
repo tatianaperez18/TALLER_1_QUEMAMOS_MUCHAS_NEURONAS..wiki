@@ -127,7 +127,6 @@ print(f"Los números ordenados de forma descendente son {descendente}")
 print(f"Potencia del mayor número elevado al menor número es {potencia}")
 print(f"Raíz cúbica del menor número es {raiz_cubica}")
 ```
-[![punto6.png](https://i.postimg.cc/HsF0k20h/punto6.png)](https://postimg.cc/JGcHTj2N)
 
 8. Escriba un programa al que se le ingrese la frecuencia de una onda en hz y como salida arroje en que parte del espectro electromagnético se encuentra
 
