@@ -85,6 +85,7 @@ else:
 * Ordenar los números de forma descendente
 * La potencia del mayor número elevado al menor número
 * La raíz cúbica del menor número
+
 * para este punto el usuario dio los 5 numeros y  con esto cree una lista para resolver los puntos dados
 * para hallar el promedio sume la lista de los numeros y luego dividi con la funcion len(), determine la cantidad de los elementos de la lista.
 * para hallar la mediana primero oreden la lista con la funcion numeros.sort y este me organizo la lista. Luego, si la cantidad de numeros es impar, la mediana sera dada por el valor central de lo contrario la mediana sera el promedio de los dos valores centrales .
@@ -127,6 +128,7 @@ print(f"Potencia del mayor número elevado al menor número es {potencia}")
 print(f"Raíz cúbica del menor número es {raiz_cubica}")
 ```
 [![punto6.png](https://i.postimg.cc/HsF0k20h/punto6.png)](https://postimg.cc/JGcHTj2N)
+
 
 8. Escriba un programa al que se le ingrese la frecuencia de una onda en hz y como salida arroje en que parte del espectro electromagnético se encuentra
 
