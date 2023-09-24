@@ -129,7 +129,6 @@ print(f"Raíz cúbica del menor número es {raiz_cubica}")
 ```
 [![punto6.png](https://i.postimg.cc/HsF0k20h/punto6.png)](https://postimg.cc/JGcHTj2N)
 
-
 8. Escriba un programa al que se le ingrese la frecuencia de una onda en hz y como salida arroje en que parte del espectro electromagnético se encuentra
 
 * Para este punto hice que el usuario pusiera el valor en Hertz (hz) con la funcion float() para que este tambien lo digitara en decimales, luego, le dije al usuario que pusiera el exponente de su numero para asi poder hallar la region del espectro electromagnetico.
