@@ -1,7 +1,7 @@
 # TALLER_1_QUEMAMOS_MUCHAS_NEURONAS.
 
 <a href='https://postimg.cc/LnZBsNmk' target='_blank'><img src='https://i.postimg.cc/LnZBsNmk/Sustainable-Badge-Logo.png' border='0' alt='Sustainable-Badge-Logo'/></a>     GRUPO: DEPORTIVO_TAPITAS                            
-NOMBRES: Heidy Tatiana Perez, David
+NOMBRES: Heidy Tatiana Perez, David Andrei Joya Reinel
 
 ### bueno empezamos con este repo:b
 
