@@ -6,6 +6,9 @@ NOMBRES: Heidy Tatiana Perez, David
 ### bueno empezamos con este repo:b
 
 1. Realice el quiz Python Beginner Quiz (20 preguntas) y adjunte pantallazo con el resultado (mínimo 90% bien).
+
+[![IMG-20230924-WA0005.jpg](https://i.postimg.cc/WbM3Q3JF/IMG-20230924-WA0005.jpg)](https://postimg.cc/nChpmn2p)
+
 2. Realice un programa que lea tres números reales y determine cuál es el mayor.
 * para este programa comence con la funcion float() para indicar que estos sean reales, luego con el funcion input(), para que el usuario ingrese el dato en este caso numeros.
 * luego, con el condicional if verifica si el primer numero es el mayor respecto a los otros, con el condicional elif para comprobar la siguiente condición si la primera es falsa verifica si el segundo numero es el mayor, de lo contrario el numero mayor seria el numero 3 imprimiendo el mensaje para cada uno, para que el usuario verifique cual fue el numero mayor.
