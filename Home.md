@@ -145,36 +145,51 @@ graph TD;
 * en ultima instancia para hallar la raiz cubica del menor numero solo utilice la variable ya declara de min y lo eleve a 1/3 de acuerdo a la ley del exponente fraccionario de las leyes de la potenciacion.
 * en ultima instancia imprimi todos los valores dados con cadena de f.string para dar el resultado de las variables.
 ```pseudocode
-print("programa para calcular el tiempo dada una distancia con difentes tipos de velocidades")
-#Entrada
 n_1 = float(input("ingrese el primer numero: "))
 n_2 = float(input("ingrese el segundo numero: "))
 n_3 = float(input("ingrese el tercer numero: "))
 n_4 = float(input("ingrese el cuarto numero: "))
 n_5 = float(input("ingrese el quinto numero: "))
-numeros = [n_1, n_2, n_3, n_4, n_5]
-#proceso
-promedio = sum(numeros)/ len(numeros)
-numeros.sort()
-if len(numeros) % 2 == 0:
-    mediana = (numeros[len(numeros) // 2 - 1] + numeros[len(numeros) // 2]) / 2
-else:
-    mediana = numeros[len(numeros) // 2]
-producto = n_1 * n_2 * n_3 * n_4 * n_5 
-promedio_multiplicativo = producto ** 1/5
-ascendente = sorted(numeros)
-descendente = sorted(numeros, reverse=True)
-mayor = max(numeros)
-menor = min(numeros)
-potencia = mayor ** menor
-raiz_cubica = menor ** 1/3
-print(f"El promedio es {promedio}")
-print(f"La mediana es {mediana}")
-print(f"El promedio multiplicativo es {promedio_multiplicativo}")
-print(f"Los números ordenados de forma ascendente son {ascendente}")
-print(f"Los números ordenados de forma descendente son {descendente}")
-print(f"Potencia del mayor número elevado al menor número es {potencia}")
-print(f"Raíz cúbica del menor número es {raiz_cubica}")
+
+
+t = float(n_1)+float(n_2)+float(n_3)+float(n_4)+float(n_5)
+
+
+l1=[n_1, n_2, n_3, n_4, n_5]
+
+for i in range(0, len(l1)):
+	for j in range(i+1, len(l1)):
+		if l1[i] >= l1[j]:
+			l1[i], l1[j] = l1[j],l1[i]
+
+u = l1[2]
+
+v = float(n_1)*float(n_2)*float(n_3)*float(n_4)*float(n_5)
+
+w = l1
+
+l2=[n_1, n_2, n_3, n_4, n_5]
+
+for i in range(0, len(l2)):
+    for j in range(i+1, len(l2)):
+        if l2[i] <= l2[j]:
+            temp = l2[i]
+            l2[i] = l2[j]
+            l2[j] = temp
+
+x = l2
+
+y = float(l2[0])**float(l1[0])
+
+z = float(l1[0])**(1.0/3)
+
+print("el promedio es", t/5)
+print("la media es", u)
+print("la media multiplicativa es", v**0.2)
+print("números ordenados de forma ascendente", w)
+print("números ordenados de forma descendiente", x) 
+print("la potencia del mayor número elevado al mayor es", y)
+print("la raiz cúbica del menor número es", z)
 ```
 [![IMG-20230924-WA0008.jpg](https://i.postimg.cc/FK8tGypM/IMG-20230924-WA0008.jpg)](https://postimg.cc/v1rSZ6ph)
 
