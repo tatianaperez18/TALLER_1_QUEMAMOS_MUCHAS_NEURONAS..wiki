@@ -11,7 +11,7 @@ NOMBRES: Heidy Tatiana Perez, David
 
 2. Realice un programa que lea tres números reales y determine cuál es el mayor.
 * para este programa comence con la funcion float() para indicar que estos sean reales, luego con el funcion input(), para que el usuario ingrese el dato en este caso numeros.
-* luego, con el condicional if verifica si el primer numero es el mayor respecto a los otros, con el condicional elif para comprobar la siguiente condición si la primera es falsa verifica si el segundo numero es el mayor, de lo contrario el numero mayor seria el numero 3 imprimiendo el mensaje para cada uno, para que el usuario verifique cual fue el numero mayor.
+* luego, con el condicional if verifica si el primer numero es el mayor respecto a los otros, con el condicional elif para comprobar la siguiente condición si la primera es falsa verifica si el segundo número es el mayor, de lo contrario el número mayor seria el numero 3 imprimiendo el mensaje para cada uno, para que el usuario verifique cual fue el numero mayor.
 
 ```pseudocode
 print("programa para verificar si dados dos numeros reales el primero es multiplo del segundo")
@@ -28,6 +28,10 @@ else:
 [![punto1.png](https://i.postimg.cc/Ssz7qyyX/punto1.png)](https://postimg.cc/R64nLxJ9)
 
 3. Realice un programa que lea un número enteros y determine si es par o impar.
+
+* para este, solo puse el entero que se desea leer y verificar con el condicional if para ver si este número es divisible entre 2 este será para de lo contrario será un número impar y se imprimirá su resultado 
+
+[![IMG-20230924-WA0006.jpg](https://i.postimg.cc/285ctqtT/IMG-20230924-WA0006.jpg)](https://postimg.cc/bdK9Dvp2)
 
 4. Realice un programa que lea dos números reales y determine si el primero es múltiplo del segundo.
 
@@ -52,6 +56,13 @@ else:
 [![punto2.png](https://i.postimg.cc/pX1f9hp9/punto2.png)](https://postimg.cc/WhgFC4mj)
 
 5. Realice un programa que lea tres números reales y determine si la suma de los dos primeros es mayor, menor o igual que el tercer número.
+
+* En este, le pedí al usuario que ingresará los tres números con la función float para establecer que estos sean reales 
+* Declare la variable x para sumar el primero número con el segundo 
+* con los condicionales if, elif verifique que la suma sea o menor, mayor o igual al tercer número, luego solo imprimí el resultado del condicional dado. 
+
+[![IMG-20230924-WA0007-1.jpg](https://i.postimg.cc/D0ptN1Pk/IMG-20230924-WA0007-1.jpg)](https://postimg.cc/YLgnGGPb)
+
 
 6. Escriba un programa que solicite al usuario una letra y determine si es una vocal o una consonante.
 
