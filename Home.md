@@ -29,7 +29,16 @@ else:
 
 3. Realice un programa que lea un número enteros y determine si es par o impar.
 
-* para este, solo puse el entero que se desea leer y verificar con el condicional if para ver si este número es divisible entre 2 este será para de lo contrario será un número impar y se imprimirá su resultado 
+* para este, solo puse el entero que se desea leer y verificar con el condicional if para ver si este número es divisible entre 2 este será para de lo contrario será un número impar y se imprimirá su resultado.
+
+```pseudocode
+X = 388
+
+If x%2 == 0:
+   Print(x, "es par.")
+Else:
+   Print(x, "es impar.")
+```
 
 [![IMG-20230924-WA0006.jpg](https://i.postimg.cc/285ctqtT/IMG-20230924-WA0006.jpg)](https://postimg.cc/bdK9Dvp2)
 
@@ -60,6 +69,21 @@ else:
 * En este, le pedí al usuario que ingresará los tres números con la función float para establecer que estos sean reales 
 * Declare la variable x para sumar el primero número con el segundo 
 * con los condicionales if, elif verifique que la suma sea o menor, mayor o igual al tercer número, luego solo imprimí el resultado del condicional dado. 
+
+```pseudocode
+n_1 = float(input("ingrese el primer número: "))
+n_2 = float(input("ingrese el segundo número: "))
+n_3 = float(input("ingrese el tercer número: "))
+
+X = float(float(n_1)+float(n_2))
+
+If float(x)<float(n_3):
+   Print("la suma de", float(n_1), "y", float(n_2), "es menor que", float(n_3))
+Else float(x)>float(n_3):
+   Print("la suma de", float(n_1), "y", float(n_2), "es mayor que", float(n_3))
+Else float(x)==float(n_3):
+   Print("la suma de", float(n_1), "y", float(n_2), "es igual que", float(n_3))
+```
 
 [![IMG-20230924-WA0007-1.jpg](https://i.postimg.cc/D0ptN1Pk/IMG-20230924-WA0007-1.jpg)](https://postimg.cc/YLgnGGPb)
 
