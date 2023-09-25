@@ -90,11 +90,22 @@ else:
 ```
 [![punto3.png](https://i.postimg.cc/WbgPfrgr/punto3.png)](https://postimg.cc/vcYj44PH)
 
+```mermaid
+graph TD;
+  A(inicio) --> B[Ingrese la letra];
+  B --> C[letra.lower];
+  C --> D(lista de vocales);
+  D --> E{la letra se encuentra en la lista de vocales?};
+  E --Sí--> F[la letra es una vocal];
+  E --No--> G[la letra es una consonante];
+  G --> H;
+  F --> H(Fin);
+```
 7. Escriba un programa que pida 5 números reales y calcule las siguientes operaciones:
 
 * El promedio
 * La mediana
-* El promedio multiplicativo (multilplica todos y luego calcula la raíz de la cantidad de operandos)
+* El promedio multiplicativo (multiplica todos y luego calcula la raíz de la cantidad de operandos)
 * Ordenar los números de forma ascendente
 * Ordenar los números de forma descendente
 * La potencia del mayor número elevado al menor número
@@ -141,6 +152,8 @@ print(f"Los números ordenados de forma descendente son {descendente}")
 print(f"Potencia del mayor número elevado al menor número es {potencia}")
 print(f"Raíz cúbica del menor número es {raiz_cubica}")
 ```
+[![IMG-20230924-WA0008.jpg](https://i.postimg.cc/FK8tGypM/IMG-20230924-WA0008.jpg)](https://postimg.cc/v1rSZ6ph)
+
 ```mermaid
 graph TD;
  A(INICIO) --> B[escriba el n_1];
