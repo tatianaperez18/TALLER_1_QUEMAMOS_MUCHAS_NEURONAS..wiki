@@ -220,7 +220,7 @@ if 3 * 10 ** 4 <=  exponente_freq and 3 * 10 ** 8 >= exponente_freq:
 elif 3 * 10 ** 8 <  exponente_freq and 3 * 10 ** 11 >= exponente_freq:
     print(f"la frecuencia de {frecuencia} se encuentra en la region del espectro electromagnetico del microondas.")
 elif 3 * 10 ** 11 <  exponente_freq and 120 * 10 ** 12 >= exponente_freq:
-    print(f"la frecuencia de {frecuencia} se encuentra en la region del espectro electromagnetico de infrarojos.")
+    print(f"la frecuencia de {frecuencia} se encuentra en la region del espectro electromagnetico de infrarrojos.")
 elif 120 * 10 ** 12 <  exponente_freq and 384 * 10 ** 12 >= exponente_freq:
     print(f"la frecuencia de {frecuencia} se encuentra en la region del espectro electromagnetico de la luz visible.")
 elif 384 * 10 ** 12 <  exponente_freq and 1.5 * 10 ** 15 >= exponente_freq:
@@ -232,7 +232,7 @@ else:
 ```
 [![punto4.png](https://i.postimg.cc/vTbVRxb3/punto4.png)](https://postimg.cc/bDVJkJGt)
 
-9. Escriba un programa que reciba el nombre en minúsculas de un país de America y retorne la ciudad capital, si el país no pertenece al continente debe arrojar país no identificado.
+9. Escriba un programa que reciba el nombre en minúsculas de un país de América y retorne la ciudad capital, si el país no pertenece al continente debe arrojar país no identificado.
 
 10. Escriba un programa que dada una distancia calcule:
 
@@ -241,13 +241,13 @@ else:
 * El tiempo que le tomaría al vehiculo comercial más veloz recorrer la distancia.
 * El tiempo que le tomaría a Bolt recorrer la distancia.
 
-* para este punto indique al usuario que pusiera la distancia en metros e indique la velocidad de sonido, luz, vehiculo comercial tome como referencia el bucatti y la velosidad de Usain Bolt todo en metros por segundo.
-* luego halle el tiempo con la formula de la velocidad que es velocidad = distancia/tiempo solo remplaze variables y despeje el tiempo hice la formula para calcular el tiempo de cada uno.
-* lo indique con la variable float en todos los tiempos y en la velocidad de Bolt debido a que la indique en decimal para que me pueda arojar resultados reales de los tiempos.
-* en ultimos, solo impromi el mensaje para cada uno con la cadena f'strings para que incluyera el resultado de la variable de cada uno.
+* para este punto indique al usuario que pusiera la distancia en metros e indiqué la velocidad de sonido, luz, vehiculo comercial tome como referencia el Bugatti y la velocidad de Usain Bolt todo en metros por segundo.
+* luego halle el tiempo con la formula de la velocidad que es velocidad = distancia/tiempo solo reemplace variables y despeje el tiempo hice la formula para calcular el tiempo de cada uno.
+* lo indique con la variable float en todos los tiempos y en la velocidad de Bolt debido a que la indique en decimal para que me pueda arrojar resultados reales de los tiempos.
+* en ultimos, solo imprimí el mensaje para cada uno con la cadena f'strings para que incluyera el resultado de la variable de cada uno.
 
 ```pseudocode
-print("programa para calcular el tiempo dada una distancia con difentes tipos de velocidades")
+print("programa para calcular el tiempo dada una distancia con diferentes tipos de velocidades")
 #Entradas
 distancia = float(input("ingrese la distancia en metros: "))
 velocidad_luz = 299792458
